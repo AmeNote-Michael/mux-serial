@@ -1,0 +1,48 @@
+appId: com.dbml.mux-serial
+productName: Mux Serial
+copyright: Copyright © 2026 DBML Group Inc.
+
+directories:
+  output: dist-packages
+
+files:
+  - src/main/**
+  - src/preload/**
+  - src/renderer/dist/**
+  - node_modules/**
+  - package.json
+
+extraMetadata:
+  main: src/main/index.js
+
+mac:
+  category: public.app-category.developer-tools
+  icon: assets/icon.icns
+  hardenedRuntime: true
+  gatekeeperAssess: false
+  entitlements: build/entitlements.mac.plist
+  entitlementsInherit: build/entitlements.mac.plist
+  target:
+    - target: dmg
+      arch: [x64, arm64]
+
+win:
+  icon: assets/icon.ico
+  target:
+    - target: nsis
+      arch: [x64, ia32]
+
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+
+linux:
+  icon: assets/icon.png
+  category: Development
+  target:
+    - target: AppImage
+      arch: [x64]
+    - target: deb
+      arch: [x64]
+
+npmRebuild: true

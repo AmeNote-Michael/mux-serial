@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Electron build output
+mux-serial-app/dist/
+mux-serial-app/dist-packages/
+mux-serial-app/node_modules/
+mux-serial-app/src/renderer/dist/
+
+# User settings/presets (personal, not project files)
+~/.mux_serial_presets.json
+~/.mux_serial_settings.json
