@@ -1,3 +1,5 @@
+I know, I know, there is TMUX - this was a fun experiment with AI.
+
 # mux_serial
 
 Serial-over-TCP multiplexer for macOS and Linux. Lets multiple processes — AI test agents, interactive consoles, loggers — share a single physical serial port simultaneously. Servers advertise themselves via mDNS so clients discover them by friendly name across the local network without knowing the IP or port.
